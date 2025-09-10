@@ -1,0 +1,108 @@
+name: untitled
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.1
+  http: ^1.2.0
+  flutter_dotenv: ^5.1.0
+  google_mobile_ads: ^5.0.0
+  youtube_player_iframe: ^4.0.0
+  youtube_player_flutter: ^9.1.1
+  qr_flutter: ^4.1.0
+  qr_code_scanner: ^1.0.1
+  googleapis_auth: ^2.0.0
+  firebase_core: ^3.15.1
+  firebase_auth: ^5.6.2
+  supabase_flutter: ^2.9.1
+  url_launcher: ^6.3.2
+  dio: ^5.4.0
+  youtube_explode_dart: ^2.0.0
+  font_awesome_flutter: ^10.8.0
+  video_player: ^2.7.0
+  image_picker: ^1.0.4
+  path_provider: ^2.1.2
+  speech_to_text: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/2.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/fonts/optima-similar/Oregon-LDO-font-family/
+    - assets/icons/Glowelle.mp4
+    - assets/icons/
+    - assets/images/
+
+  fonts:
+    - family: OregonLDO
+      fonts:
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Black.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Black Oblique.ttf
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Black Sinistral.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Bold.ttf
+          weight: 700
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Bold Oblique.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Book.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Book Oblique.ttf
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Book Sinistral.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Condensed.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Condensed Black.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Condensed Black Oblique.ttf
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Condensed Bold.ttf
+          weight: 700
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Condensed Bold Oblique.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Condensed Oblique.ttf
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO DemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO DemiBold Oblique.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO DemiBold Sinistral.ttf
+          weight: 600
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Extended.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Extended Black.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Extended Black Oblique.ttf
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Extended Bold.ttf
+          weight: 700
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Extended Bold Oblique.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO Extended Oblique.ttf
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO ExtraBlack.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO ExtraBlack Oblique.ttf
+          style: italic
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO ExtraBlack Sinistral.ttf
+        - asset: assets/fonts/optima-similar/Oregon-LDO-font-family/Oregon LDO ExtraBold.ttf
+          weight: 800
